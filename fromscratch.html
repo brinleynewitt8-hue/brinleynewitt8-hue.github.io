@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploring New York City | Brinley Newitt</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body>
+    <header class="page-header" id="top">
+        <nav aria-label="Page navigation">
+            <a href="index.html">Back to my home page</a>
+            <a href="app.html">NYC Trip Planner</a>
+            <a href="#nyc-data">Jump to the NYC dashboard</a>
+        </nav>
+        <h1>Exploring New York City</h1>
+        <p>A two-day itinerary through Manhattan and Brooklyn.</p>
+    </header>
+
+    <main>
+        <div class="content-block itinerary">
+            <figure>
+                <img class="city-photo"
+                     src="assets/img/nyc%20background.jpeg"
+                     alt="The Brooklyn Bridge and Manhattan skyline at dusk"
+                     width="547" height="365">
+            </figure>
+            <section aria-labelledby="itinerary-title">
+                <h2 id="itinerary-title">My NYC itinerary</h2>
+                <ol>
+                    <li>
+                        Explore Manhattan
+                        <ul>
+                            <li>Walk through Central Park</li>
+                            <li>Visit the Metropolitan Museum of Art</li>
+                        </ul>
+                    </li>
+                    <li>
+                        Spend an afternoon in Brooklyn
+                        <ul>
+                            <li>Walk across the Brooklyn Bridge</li>
+                            <li>Explore Brooklyn Bridge Park</li>
+                        </ul>
+                    </li>
+                </ol>
+            </section>
+        </div>
+
+        <div class="content-block">
+            <h2>BYU Vocal Point performs “Go the Distance”</h2>
+            <iframe class="video"
+                    src="https://www.youtube.com/embed/Cv6uxP7wTw8"
+                    title="Go the Distance by BYU Vocal Point featuring the All-American Boys Chorus"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="encrypted-media; picture-in-picture"
+                    allowfullscreen></iframe>
+            <p><a href="https://www.youtube.com/watch?v=Cv6uxP7wTw8">Watch on YouTube</a></p>
+        </div>
+
+        <div class="content-block" id="nyc-data">
+            <h2>Explore NYC Airbnb listings</h2>
+            <tableau-viz
+                src="https://public.tableau.com/views/AirbnbListingsinNewYorkCityProject_/Dashboard1"
+                width="100%" height="760" toolbar="bottom" hide-tabs>
+            </tableau-viz>
+            <p>Dashboard by Adumodwa Mncwili. <a href="https://public.tableau.com/app/profile/adumodwa.mncwili/viz/AirbnbListingsinNewYorkCityProject_/Dashboard1">Open on Tableau Public</a></p>
+        </div>
+    </main>
+
+    <footer>
+        <a href="#top">Back to top</a>
+    </footer>
+</body>
+</html>
